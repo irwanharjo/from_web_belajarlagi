@@ -1,0 +1,32 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(python -m http.server 8000)",
+      "Bash(curl -s -o /dev/null -w \"HTTP Status: %{http_code}\\\\n\" http://localhost:8000/index.html)",
+      "Bash(curl -s http://localhost:8000/script.js)",
+      "Bash(npm -v)",
+      "PowerShell(node -v)",
+      "PowerShell(npm -v)",
+      "Bash(python -m pip --version)",
+      "Bash(pip show *)",
+      "Bash(python -m pip show playwright selenium)",
+      "Read(//c/Program Files \\(x86\\)/Microsoft/Edge/Application//**)",
+      "Read(//c/Program Files/Google/Chrome/Application//**)",
+      "Read(//c/Program Files \\(x86\\)/Google/Chrome/**)",
+      "Bash(python -m unittest tests/test_registration_form.py -v)",
+      "Bash(python -m pip show flask)",
+      "Bash(cd \"/d/Latihan Claude Belajarlagi/workshop-claude-code\" && ls)",
+      "Bash(netstat -ano)",
+      "Bash(python server.py)",
+      "Bash(curl -s -o /dev/null -w \"Halaman utama: %{http_code}\\\\n\" http://localhost:8000/index.html)",
+      "Bash(curl -s -X POST http://localhost:8000/api/daftar -H \"Content-Type: application/json\" -d '{\"nama\":\"Budi Santoso\",\"email\":\"budi@email.com\",\"jumlahTiket\":2}')",
+      "Bash(curl -s -X POST http://localhost:8000/api/daftar -H \"Content-Type: application/json\" -d '{\"nama\":\"Budi Santoso\",\"email\":\"abc\",\"jumlahTiket\":2}')",
+      "Bash(command -v vercel)",
+      "Bash(python -m py_compile api/daftar.py server.py tests/test_registration_form.py)",
+      "Bash(python -c \"import json; json.load\\(open\\('vercel.json'\\)\\); print\\('vercel.json valid'\\)\")",
+      "Bash(python -c \"import json; json.load\\(open\\('package.json'\\)\\); print\\('package.json valid'\\)\")",
+      "Bash(cd \"/d/Latihan Claude Belajarlagi/workshop-claude-code\" && rm -rf api/__pycache__ tests/__pycache__)",
+      "Bash(cd \"/d/Latihan Claude Belajarlagi/workshop-claude-code\" && rm -rf tests/__pycache__)"
+    ]
+  }
+}

@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>E-Tiket — Workshop Claude Code</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <main class="container ticket-container">
+
+    <!-- ===== Kartu E-Tiket: tampil kalau data tiket lengkap ===== -->
+    <div class="ticket-card" id="ticket-card">
+      <div class="ticket-header">
+        <p class="eyebrow">E-Tiket Resmi</p>
+        <h1>Workshop Claude Code</h1>
+        <p class="ticket-event-meta">Sabtu, 18 Juli 2026 &middot; Tech Hub Jakarta</p>
+      </div>
+
+      <div class="ticket-divider"></div>
+
+      <div class="ticket-body">
+        <div class="ticket-field">
+          <span class="ticket-label">Nama Pendaftar</span>
+          <span class="ticket-value" id="tiket-nama">-</span>
+        </div>
+        <div class="ticket-field">
+          <span class="ticket-label">Jumlah Tiket</span>
+          <span class="ticket-value" id="tiket-jumlah">-</span>
+        </div>
+        <div class="ticket-field">
+          <span class="ticket-label">Kode Tiket</span>
+          <span class="ticket-value ticket-kode" id="tiket-kode">-</span>
+        </div>
+      </div>
+
+      <div class="ticket-divider"></div>
+
+      <div class="ticket-qr">
+        <img id="tiket-qr-img" alt="QR Code kode tiket" />
+        <p class="ticket-qr-hint">Tunjukkan QR ini saat check-in di lokasi acara</p>
+      </div>
+    </div>
+
+    <!-- ===== Pesan ini muncul kalau halaman dibuka tanpa data tiket ===== -->
+    <p class="ticket-not-found" id="ticket-not-found">
+      Data tiket tidak ditemukan. Pastikan kamu membuka halaman ini melalui
+      tautan "Lihat E-Tiket Saya" setelah berhasil mendaftar.
+    </p>
+
+    <a href="index.html" class="btn btn-primary ticket-back-link">Kembali ke Halaman Utama</a>
+  </main>
+
+  <script src="ticket.js"></script>
+</body>
+</html>

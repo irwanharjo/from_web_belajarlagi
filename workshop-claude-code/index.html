@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Workshop Claude Code</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ===== Bagian Hero: judul, deskripsi, tanggal & lokasi acara ===== -->
+  <header class="hero">
+    <div class="container hero-content">
+      <p class="eyebrow">Workshop Eksklusif</p>
+      <h1>Workshop Claude Code</h1>
+      <p class="hero-desc">
+        Pelajari cara membangun aplikasi lebih cepat menggunakan Claude Code —
+        asisten AI untuk coding langsung dari terminal. Cocok untuk developer
+        pemula maupun profesional yang ingin meningkatkan produktivitas.
+      </p>
+
+      <div class="hero-meta">
+        <div class="meta-item">
+          <span class="meta-icon">📅</span>
+          <div>
+            <span class="meta-label">Tanggal</span>
+            <span class="meta-value">Sabtu, 18 Juli 2026 &middot; 09.00 - 13.00 WIB</span>
+          </div>
+        </div>
+        <div class="meta-item">
+          <span class="meta-icon">📍</span>
+          <div>
+            <span class="meta-label">Lokasi</span>
+            <span class="meta-value">Tech Hub Jakarta, Jl. Sudirman No. 88</span>
+          </div>
+        </div>
+      </div>
+
+      <a href="#daftar" class="btn btn-primary">Beli Tiket</a>
+    </div>
+  </header>
+
+  <main class="container">
+    <!-- ===== Bagian Info: penjelasan workshop & poin-poin unggulan ===== -->
+    <section class="info-section">
+      <h2>Tentang Workshop</h2>
+      <p>
+        Workshop ini akan membahas dasar-dasar penggunaan Claude Code, alur kerja
+        AI-assisted development, hingga tips praktis untuk menyelesaikan tugas
+        coding sehari-hari dengan lebih efisien. Materi disampaikan langsung,
+        interaktif, dan disertai sesi tanya jawab.
+      </p>
+
+      <div class="highlights">
+        <div class="highlight-card">
+          <h3>🚀 Praktik Langsung</h3>
+          <p>Latihan hands-on membangun fitur nyata menggunakan Claude Code.</p>
+        </div>
+        <div class="highlight-card">
+          <h3>👨‍💻 Untuk Semua Level</h3>
+          <p>Materi disusun agar mudah diikuti pemula maupun developer berpengalaman.</p>
+        </div>
+        <div class="highlight-card">
+          <h3>🎁 Sertifikat & E-Book</h3>
+          <p>Setiap peserta mendapatkan sertifikat dan materi tambahan setelah acara.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Bagian Form: pendaftaran & pembelian tiket ===== -->
+    <section class="form-section" id="daftar">
+      <h2>Formulir Pendaftaran</h2>
+      <p class="form-subtitle">Isi data di bawah untuk membeli tiket workshop.</p>
+
+      <form id="registration-form" novalidate>
+        <div class="form-group">
+          <label for="nama">Nama Lengkap</label>
+          <input type="text" id="nama" name="nama" placeholder="Masukkan nama lengkap" required />
+          <span class="error-message" id="error-nama"></span>
+        </div>
+
+        <div class="form-group">
+          <label for="email">Email</label>
+          <input type="email" id="email" name="email" placeholder="nama@email.com" required />
+          <span class="error-message" id="error-email"></span>
+        </div>
+
+        <div class="form-group">
+          <label for="jumlah-tiket">Jumlah Tiket</label>
+          <input type="number" id="jumlah-tiket" name="jumlah-tiket" min="1" max="10" value="1" required />
+          <span class="error-message" id="error-tiket"></span>
+        </div>
+
+        <div class="total-price-box">
+          <span class="total-price-label">Total Harga</span>
+          <span class="total-price-value" id="total-harga">Rp50.000</span>
+        </div>
+
+        <span class="error-message" id="error-submit"></span>
+
+        <button type="submit" class="btn btn-danger btn-full" id="btn-beli-tiket">Beli Tiket</button>
+      </form>
+
+      <div class="success-message" id="success-message">
+        ✅ Terima kasih! Pendaftaran kamu berhasil. Kode tiket kamu:
+        <strong id="kode-tiket"></strong>
+        <br />
+        <a href="#" id="link-lihat-tiket" class="btn btn-primary btn-full" target="_blank" rel="noopener">
+          Lihat E-Tiket Saya →
+        </a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>&copy; 2026 Workshop Claude Code. Semua hak dilindungi.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

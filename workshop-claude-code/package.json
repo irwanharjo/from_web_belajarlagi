@@ -1,0 +1,10 @@
+{
+  "name": "workshop-claude-code",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Halaman pendaftaran Workshop Claude Code (HTML/CSS/JS statis + API Python di Vercel)",
+  "scripts": {
+    "build": "echo 'Tidak ada proses build: file HTML/CSS/JS disajikan langsung apa adanya.'",
+    "dev": "python server.py"
+  }
+}
